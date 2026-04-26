@@ -1,3 +1,8 @@
+// Point d'entrée de l'application React.
+// Intègre Redux (Provider) et Apollo (ApolloProvider).
+// Monte le composant racine <App /> dans le DOM.
+
+
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { Provider } from 'react-redux';

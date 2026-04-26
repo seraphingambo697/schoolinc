@@ -1,3 +1,4 @@
+/* Styles de base pour les layouts */
 .app-layout {
     display: flex;
     flex-direction: column;
@@ -7,9 +8,21 @@
 .app-header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 1rem;
     background: #1e293b;
     color: white;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 
 .main-content {
@@ -21,6 +34,11 @@
     width: 250px;
     background: #f1f5f9;
     padding: 1rem 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
 }
 
 .sidebar a {
@@ -46,4 +64,23 @@
     align-items: center;
     min-height: 100vh;
     background: #f8fafc;
+}
+
+.auth-card {
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.error {
+    color: red;
+}
+
+.stats {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
 }
